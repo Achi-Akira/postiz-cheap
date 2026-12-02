@@ -1,0 +1,8 @@
+{
+  "name": "postiz-cheap",
+  "version": "1.0.0",
+  "description": "Self-host and use Postiz-cheap, an open-source social media scheduler with a content calendar, AI post writer and publishing to YouTube, TikTok, Instagram, X, Facebook, LinkedIn, Threads and Pinterest through MuAPI.",
+  "repository": "https://github.com/Achi-Akira/postiz-cheap",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduler", "content-calendar", "publishing", "nextjs", "self-hosted"]
+}
